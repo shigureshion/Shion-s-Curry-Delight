@@ -47,20 +47,6 @@ An addon for Farmer's Delight.
   レシピ（豆板醤、南蛮漬け等）で使えるようになります。
   未導入でも単体で動作します。
 
-## ビルド方法
-
-1. JDK 17 を用意する
-2. Forge MDK 1.20.1-47.4.28 のプロジェクトにソースを配置する
-   （詳しい手順は SETUP.md を参照）
-3. Farmer's Delight の jar を `libs/` に入れる
-4. ビルドする
-
-```
-gradlew.bat build
-```
-
-`build/libs/` に `shions_curry_delight-1.0.0.jar` が生成されます。
-
 ## 設計書
 
 仕様の詳細は [DESIGN.md](DESIGN.md) を参照してください。
