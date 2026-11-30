@@ -51,6 +51,9 @@ An addon for Farmer's Delight.
 
 仕様の詳細は [DESIGN.md](DESIGN.md) を参照してください。
 
+## ライセンス
+アドオン元のFarmer's Delightに準ずるものとします。
+
 ## 免責事項
 趣味で作ったものなので、バグ対応とか要望対応は気分でやります。
 基本的にはそういった意見は受け付けません。
